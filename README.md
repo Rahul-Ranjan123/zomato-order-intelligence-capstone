@@ -2,6 +2,8 @@
 
 An end-to-end food delivery analytics, machine learning, NLP/retrieval, and API project covering Parts A through E using a synthetic dataset (seed `2026`).
 
+> **Note on `models/rf_delivery_time.joblib` (141.66 MB):** Tracked via Git LFS. If cloning without Git LFS installed, either download the raw file directly from GitHub or run `python src/part_c_modeling.py` to regenerate it.
+
 ## Project Structure
 
 ```text
